@@ -2,7 +2,7 @@
 
 # Hey, I'm Lucas 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C1233E&center=true&vCenter=true&width=520&lines=Information+Systems+student+%40+UFV;QA+mindset+%C2%B7+full-stack+builder;Building+ParkFinder+%F0%9F%85%BF%EF%B8%8F+(my+TCC);Exploring+Deep+Learning%2C+NLP+%26+Computer+Vision;Flamengo+ate+morrer+%F0%9F%94%B4%E2%9A%AB" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C1233E&center=true&vCenter=true&width=520&lines=Information+Systems+student+%40+UFV;QA+mindset+%C2%B7+full-stack+builder;Working+on+my+undergraduate+thesis+%F0%9F%8E%93;Exploring+Deep+Learning%2C+NLP+%26+Computer+Vision;Flamengo+ate+morrer+%F0%9F%94%B4%E2%9A%AB" alt="Typing SVG" />
 
 </div>
 
@@ -12,7 +12,7 @@
 
 I'm **Lucas Brasil**, an **Information Systems** student at **UFV**. I started on the **QA (Quality Assurance)** path, and I still look at everything with a tester's eyes: *what could break here, and how would I prove it works?*
 
-Lately that curiosity has taken me further: I'm building **ParkFinder**, a full-stack mobile app, as my undergraduate thesis, and I've been getting my hands dirty with **Machine Learning and AI**: fine-tuning language models, training CNNs, and checking that the results hold up.
+Lately that curiosity has taken me further: I'm building a full-stack mobile app as my undergraduate thesis, and I've been getting my hands dirty with **Machine Learning and AI**: fine-tuning language models, training CNNs, and checking that the results hold up.
 
 Outside of code, you'll usually find me watching a Flamengo match, win or lose.
 
@@ -32,19 +32,14 @@ Outside of code, you'll usually find me watching a Flamengo match, win or lose.
 
 ---
 
-### 🅿️ Now building: ParkFinder
+### 🎓 Now building: my undergraduate thesis
 
-My undergraduate thesis (TCC @ UFV). It's a **crowdsensing** app that tells drivers how likely they are to find a parking spot **before they get there**. Drivers say where they're going, the app shows the chance of parking in that region in real time, and when they arrive they answer one question: *did you park?* Each answer updates the index for that region.
+A full-stack mobile app (TCC @ UFV). I'm keeping the idea under wraps until the defense, planned for 2027, but I can talk about how it's built:
 
-<p align="center">
-  <img src="./assets/parkfinder.svg" alt="ParkFinder: city regions colored by parking availability and the 4-step flow (destination, region lookup with PostGIS, availability index, driver feedback)" width="100%" />
-</p>
-
-- 📱 **Mobile:** React Native + Expo (TypeScript), maps with OpenStreetMap tiles, location and notifications
+- 📱 **Mobile:** React Native + Expo (TypeScript)
 - ⚡ **API:** async FastAPI + Pydantic, layered into routes, services and repositories; JWT + bcrypt auth
-- 🗺️ **Data:** PostgreSQL + PostGIS (`ST_Contains`, GiST indexes), SQLAlchemy 2 + GeoAlchemy2, Alembic migrations
-- 🧪 **Quality:** unit and integration tests with Pytest against a real PostGIS database; Docker Compose for the whole stack
-- 🎓 Thesis in progress. Case study city: Ouro Branco – MG
+- 🗄️ **Data:** PostgreSQL, SQLAlchemy 2, Alembic migrations
+- 🧪 **Quality:** 100+ unit and integration tests with Pytest against a real database; Docker Compose for the whole stack
 
 ---
 
@@ -56,20 +51,20 @@ The QA habit came with me into ML: **split the data properly, compare against ho
 <tr>
 <td width="50%" valign="top">
 
-#### 📈 [AlphaPulse](https://github.com/otavio-pierin/AlphaPulse)
+#### 📉 [Sismo](https://github.com/otavio-pierin/Sismo)
 <sub>👥 team project · SIN 323 Artificial Intelligence · UFV</sub>
 
-Reads Brazilian financial news headlines and measures market sentiment for the Ibovespa, then tests whether that sentiment can predict the next trading session.
+A seismograph for the stock market: it doesn't say which way prices go, but **how much they should shake**. It forecasts volatility for 13 B3 assets and measures how much of that risk comes from elections.
 
-- Fine-tuned **FinBERT-PT-BR** (~110M params) on expert-labeled news
-- Compared **LSTM, Bi-LSTM, CNN, Transformer, MLP, SVM** and logistic regression with early/late fusion and stacking
-- **Walk-forward** validation over 630 sessions with p-values and leakage safeguards
-- Data collection (Google News RSS, yfinance, SQLite) + **Streamlit** app
+- HAR baseline plus layers (price, news, election calendar, polls), **each one measured against the previous**
+- **Walk-forward** validation, 2021 to 2026, with **Diebold-Mariano** tests
+- The election calendar cut forecast error (QLIKE) by 9.5% vs. HAR, significant in 8 of 13 assets; market news didn't help
+- Grew out of [AlphaPulse](https://github.com/otavio-pierin/AlphaPulse), where we fine-tuned **FinBERT-PT-BR** on financial news (77.1% → 88.4% accuracy)
 
-<img src="https://img.shields.io/badge/sentiment_accuracy-77.1%25_%E2%86%92_88.4%25-a6e3a1?style=flat-square" alt="sentiment accuracy 77.1% to 88.4%"/>
-<img src="https://img.shields.io/badge/next--day_forecast-not_better_than_chance-f9e2af?style=flat-square" alt="next-day forecast not better than chance"/>
+<img src="https://img.shields.io/badge/volatility_regime-61.6%25_vs_53.9%25_baseline-a6e3a1?style=flat-square" alt="volatility regime accuracy 61.6% vs 53.9% baseline"/>
+<img src="https://img.shields.io/badge/app-Streamlit-89b4fa?style=flat-square" alt="Streamlit app"/>
 
-<sub>That second badge is a finding, not a bug: we reported it honestly, and it's consistent with the efficient-market hypothesis.</sub>
+<sub>🎤 Presented at UFV's Academic Showcase of Artificial Intelligence Projects, 2026. Academic project, not investment advice.</sub>
 
 </td>
 <td width="50%" valign="top">

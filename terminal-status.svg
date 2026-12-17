@@ -40,7 +40,7 @@
       </text>
 
       <text x="42" y="168" opacity="0">
-        <tspan fill="#89b4fa">building</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#f9e2af">"ParkFinder · FastAPI + PostGIS + Expo"</tspan><tspan fill="#cdd6f4">,</tspan>
+        <tspan fill="#89b4fa">building</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#f9e2af">"my thesis · FastAPI + Postgres + Expo"</tspan><tspan fill="#cdd6f4">,</tspan>
         <animate attributeName="opacity" from="0" to="1" begin="2.0s" dur="0.3s" fill="freeze"/>
       </text>
 

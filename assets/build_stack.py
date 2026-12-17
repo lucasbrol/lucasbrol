@@ -17,8 +17,8 @@ SIMPLE = "https://cdn.simpleicons.org/{}"
 
 # Projetos (cor do ponto embaixo de cada ferramenta).
 PROJECTS = {
-    "P": ("ParkFinder", "#a6e3a1"),
-    "A": ("AlphaPulse", "#89b4fa"),
+    "P": ("Thesis", "#a6e3a1"),
+    "A": ("Sismo", "#89b4fa"),
     "L": ("Leukemia", "#f38ba8"),
     "F": ("Portfolio", "#f9e2af"),
     "E": ("EventHub", "#fab387"),
