@@ -44,7 +44,7 @@ My undergraduate thesis (TCC @ UFV). It's a **crowdsensing** app that tells driv
 - ⚡ **API:** async FastAPI + Pydantic, layered into routes, services and repositories; JWT + bcrypt auth
 - 🗺️ **Data:** PostgreSQL + PostGIS (`ST_Contains`, GiST indexes), SQLAlchemy 2 + GeoAlchemy2, Alembic migrations
 - 🧪 **Quality:** unit and integration tests with Pytest against a real PostGIS database; Docker Compose for the whole stack
-- 🔒 Repository is private while the thesis is in progress. Case study city: Ouro Branco – MG
+- 📂 Code: [github.com/lucasbrol/ParkFinder](https://github.com/lucasbrol/ParkFinder) (thesis in progress). Case study city: Ouro Branco – MG
 
 ---
 
@@ -103,7 +103,7 @@ Classifies microscope images of single cells as **leukemic (B-ALL) or normal** (
 | 🚕 [**RideFleet**](https://github.com/lucasbrol/SIN142-RideFleet) | 👥 Ride-hailing service in a federation of apps (SIN 142 Distributed Systems, UFV). When it runs out of drivers it hands rides to other groups through an auction on a central server, and it takes rides from them the same way: Redis Streams queues, Lamport clock, distributed lock + saga, Nginx load balancer over 2 instances, Prometheus/Grafana metrics | FastAPI · PostgreSQL · Redis · Nginx · Prometheus · Grafana · React · Docker |
 | 🌐 [**portfolio**](https://github.com/lucasbrol/portfolio) | My portfolio, with an AI assistant that uses **RAG** to answer only from verified info about me, plus tests that check it doesn't make things up | Next.js · TypeScript · Gemini · Vitest · Playwright · GitHub Actions |
 | 🎟️ [**EventHub QA**](https://github.com/lucasbrol/Eventhub-qa-project) | End-to-end manual QA workflow: requirements, test scenarios and cases, execution, bug reports, retesting | Jira · Markdown |
-| 🛍️ [**LabDeProg**](https://github.com/lucasbrol/labdeprog) | 👥 Clothing e-commerce with auth and shopping cart | Django · MySQL · Pytest · Docker |
+| 🛍️ [**LabDeProg**](https://github.com/lucasbrol/labdeprog) | 👥 Clothing store with sign-up, login and a product showcase | Django · MySQL · Pytest · Docker |
 | 📅 [**Agenda UFV**](https://github.com/lucasbrol/Sistema-de-eventos---SIN-493) | 👥 Event scheduling system with sessions and bookings, no frameworks | PHP · JavaScript · HTML · CSS |
 | 🎮 [**Caipihead**](https://github.com/lucasbrol/Jogo-Caipihead-em-Python-) · [**Snake**](https://github.com/lucasbrol/Jogo-Cobrinha-em-Python-) | Games built to practice object-oriented programming | Python · Pygame |
 
