@@ -44,7 +44,7 @@ My undergraduate thesis (TCC @ UFV). It's a **crowdsensing** app that tells driv
 - ⚡ **API:** async FastAPI + Pydantic, layered into routes, services and repositories; JWT + bcrypt auth
 - 🗺️ **Data:** PostgreSQL + PostGIS (`ST_Contains`, GiST indexes), SQLAlchemy 2 + GeoAlchemy2, Alembic migrations
 - 🧪 **Quality:** unit and integration tests with Pytest against a real PostGIS database; Docker Compose for the whole stack
-- 📂 Code: [github.com/lucasbrol/ParkFinder](https://github.com/lucasbrol/ParkFinder) (thesis in progress). Case study city: Ouro Branco – MG
+- 🎓 Thesis in progress. Case study city: Ouro Branco – MG
 
 ---
 
